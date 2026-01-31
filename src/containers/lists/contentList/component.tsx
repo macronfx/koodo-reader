@@ -171,7 +171,8 @@ class ContentList extends React.Component<ContentListProps, ContentListState> {
         bookLocation
       );
       this.setState({ expandedItems: expandedPaths }, () => {
-        scrollContents(chapter.label, bookLocation.chapterHref);
+        // macron: fixed object possible "undefined"
+        scrollContents(chapter?.label || "", bookLocation.chapterHref);
       });
     }
   }

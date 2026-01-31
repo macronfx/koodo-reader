@@ -2,6 +2,7 @@ import { RouteComponentProps } from "react-router-dom";
 export interface HeaderProps extends RouteComponentProps<any> {
   isSearch: boolean;
   isSortDisplay: boolean;
+  isFilterDisplay: boolean; // macron: filter
   isAboutOpen: boolean;
   isCollapsed: boolean;
   isNewWarning: boolean;
@@ -13,6 +14,7 @@ export interface HeaderProps extends RouteComponentProps<any> {
   userInfo: any;
   bookSortCode: { sort: number; order: number };
   handleSortDisplay: (isSortDisplay: boolean) => void;
+  handleFilterDisplay: (isFilterDisplay: boolean) => void; // macron: filter
   handleSetting: (isSettingOpen: boolean) => void;
   handleAbout: (isAboutOpen: boolean) => void;
   handleBackupDialog: (isBackup: boolean) => void;
